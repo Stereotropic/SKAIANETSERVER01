@@ -1,0 +1,9 @@
+@font-face { 
+    font-family: 'Font1'; 
+    src: url('https://file.garden/YuYVNOgHkWVkfRda/website%20stuff/windows-bold%5B1%5D.ttf'); format('truetype');
+    font-weight: normal;
+    font-style: normal;
+} 
+      body {
+         font-family: 'Font1', Impact;
+      }
