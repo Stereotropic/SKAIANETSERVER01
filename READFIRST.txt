@@ -1,8 +1,0 @@
-<!DOCTYPE html>
-    <html>
-        <body>
- This entry is for testing. In each of the test entry files, I'm going to paste in a load of nothing. Isn't that fun? 
- It's just to fill out space so these test files aren't a singular sentence long. Since this one is labelled "READFIRST", I'll just say a couple extra things before you move onto the next few. For example, I'll hopefully be able to get this website "Password Protected", and leave the password somewhere in the comic to find. It.. likely wont be too hidden if you inspect the website though. Because I'm not that talented. 
-
-        </body>
-    </html>
